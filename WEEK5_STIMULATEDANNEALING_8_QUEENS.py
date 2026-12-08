@@ -56,7 +56,7 @@ print()
 solution = simulated_annealing()
 if calculate_cost(solution) == 0:
 
-30
+
 
 print("\nChessboard:")
 display_board(solution)
